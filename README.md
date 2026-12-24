@@ -1,4 +1,4 @@
-# ADV-VULN-TRACE
+# vuln-TRACE
 
 A small adversarial eval for **confident-but-wrong** model behaviour: 33 hand-authored cases across 16 failure classes. Each case gives the model a fixed packet of evidence and a realistic task, and a lexical grader checks whether the answer stayed inside what the packet supports.
 
